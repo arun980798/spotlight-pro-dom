@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: black;
+  background-image: url("https://images.unsplash.com/photo-1761839259946-2d80f8e72e18?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMnx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+}
+
+:root {
+  --red: rgba(255, 0, 0, 0.024);
+  --x: 50px;
+  --y: 50px;
+}
+
+#box {
+  height: 100%;
+  width: 100%;
+  background: radial-gradient(circle 150px at var(--x) var(--y), var(--red), rgb(14, 14, 14));
+}/*# sourceMappingURL=style.css.map */
